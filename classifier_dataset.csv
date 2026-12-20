@@ -1,0 +1,31 @@
+question,label
+What is a Python variable?,in_scope
+How do I assign a value to a variable?,in_scope
+What are Python expressions?,in_scope
+How do I write a Python function?,in_scope
+What is a Python statement?,in_scope
+How does a while loop work?,in_scope
+What are Python operators?,in_scope
+How do I use strings in Python?,in_scope
+What is recursion in Python?,in_scope
+How do I define a class?,in_scope
+What is a list in Python?,in_scope
+How does a for loop work?,in_scope
+What are Python keywords?,in_scope
+How do I use conditional statements?,in_scope
+What is a function parameter?,in_scope
+Who won the FIFA World Cup?,out_of_scope
+What is the capital of Japan?,out_of_scope
+How does photosynthesis work?,out_of_scope
+Who is the president of the United States?,out_of_scope
+What is the weather today?,out_of_scope
+How do airplanes fly?,out_of_scope
+What is the human digestive system?,out_of_scope
+Who invented the telephone?,out_of_scope
+What is the stock market?,out_of_scope
+How do I cook pasta?,out_of_scope
+What is the distance between Earth and Mars?,out_of_scope
+Who wrote Romeo and Juliet?,out_of_scope
+How do volcanoes erupt?,out_of_scope
+What are the symptoms of flu?,out_of_scope
+When was the Taj Mahal built?,out_of_scope
